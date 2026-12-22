@@ -1,0 +1,7 @@
+*.exe
+*.pdb
+*.tmp
+_ui_*.png
+_preview_*.png
+_corrupt_*.json
+__pycache__/
